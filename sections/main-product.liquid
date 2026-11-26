@@ -358,7 +358,12 @@
                                             <div class="d-flex align-items-center justify-content-between flex-wrap">
                                                 <div class="product__price style-large mb-0">
                                                     <div class="d-flex flex-nowrap align-items-center">
-                                                        {% comment %}price hidden{% endcomment %}
+                                                        {% render 'product-price',
+                                                                variant: current_variant,
+                                                                show_vendor: false,
+                                                                style: 'large',
+                                                                show_badges: true
+                                                        %}
                                                         {% if cart.taxes_included or shop.shipping_policy.body != blank %}
                                                             <div class="product__policies rte fs-14" data-product-policies>
                                                                 {% if cart.taxes_included %}
@@ -476,26 +481,14 @@
                         "
                                                         >
                                                             <div class="am-pd-actions">
-                                                                <button type="button" class="btn btn-primary order-now-btn"
-                                                                        data-order-now data-product-title="{{ product.title | escape }}"
-                                                                        data-product-url="{{ product.url }}">Order Now</button>
-                                                                <a class="am-btn am-pd-call" href="tel:+917573030683"><i class="bi bi-telephone-fill"></i> <span class="am-pd-call__label">Call</span> <span class="am-pd-call__num">+91-757 303 0683</span></a>
-                                                            </div>
-                                                            <ul class="am-pd-chips">
-                                                                <li><i class="bi bi-patch-check"></i> Quality checked</li>
-                                                                <li><i class="bi bi-geo-alt"></i> Made in Vadodara</li>
-                                                                {% unless product.has_only_default_variant %}<li><i class="bi bi-box-seam"></i> {{ product.variants.size }} pack sizes</li>{% endunless %}
-                                                            </ul>
                                                             <button
                                                                     type="submit"
                                                                     name="add"
-                                                                    hidden
-                                                                    style="display:none"
                                                                     {% unless current_variant.available %}
                                                                         aria-disabled="true"
                                                                     {% endunless %}
                                                                     aria-label="{% unless current_variant.available %}{{ 'products.product.sold_out' | t }}{% else %}{{ 'products.product.add_to_cart' | t }}{% endunless %}"
-                                                                    class="btn w-100 mb-0 btn-primary{% if block.settings.enable_payment_button %} mb-2{% endif %}"
+                                                                    class="btn btn-primary order-now-btn mb-0{% if block.settings.enable_payment_button %} mb-2{% endif %}"
                                                                     {% if settings.enable_ajax %}
                                                                         aria-haspopup="dialog"
                                                                     {% endif %}
@@ -512,8 +505,15 @@
                            <span class="icon-repeat"><i class="bi bi-arrow-repeat"></i></span>
                           </span>
                                                             </button>
+                                                                <a class="am-btn am-pd-call" href="tel:+917573030683"><i class="bi bi-telephone-fill"></i> <span class="am-pd-call__label">Call</span> <span class="am-pd-call__num">+91-757 303 0683</span></a>
+                                                            </div>
+                                                            <ul class="am-pd-chips">
+                                                                <li><i class="bi bi-patch-check"></i> Quality checked</li>
+                                                                <li><i class="bi bi-geo-alt"></i> Made in Vadodara</li>
+                                                                {% unless product.has_only_default_variant %}<li><i class="bi bi-box-seam"></i> {{ product.variants.size }} pack sizes</li>{% endunless %}
+                                                            </ul>
                                                             {% if block.settings.enable_payment_button %}
-                                                                
+                                                                {{ form | payment_button }}
                                                             {% endif %}
                                                         </div>
                                                     </div>
