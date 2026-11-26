@@ -58,7 +58,7 @@
             "image_height": "adapt",
             "show_secondary_image": true,
             "show_vendor": true,
-            "enable_quick_add": false,
+            "enable_quick_add": true,
             "margin_bottom": 4
           }
         },

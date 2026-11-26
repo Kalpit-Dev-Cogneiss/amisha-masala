@@ -92,11 +92,11 @@
   <section class="pd-cta">
     <div class="container page-width pd-cta__inner" data-reveal="zoom">
       <div>
-        <h2 class="pd-cta__title">Interested in {{ product.title | escape }}?</h2>
+        <h2 class="pd-cta__title">Ready to order {{ product.title | escape }}?</h2>
         <p class="pd-cta__text">{{ section.settings.cta_text | escape }}</p>
       </div>
       <div class="pd-cta__btns">
-        <button type="button" class="am-btn am-btn--gold" data-order-now data-product-title="{{ product.title | escape }}" data-product-url="{{ product.url }}">Order now <i class="bi bi-arrow-right"></i></button>
+        <button type="button" class="am-btn am-btn--gold" data-pd-to-form>Add to cart <i class="bi bi-cart-plus"></i></button>
         <a class="am-btn pd-cta__call" href="tel:{{ phone_digits }}"><i class="bi bi-telephone-fill"></i> {{ section.settings.phone | escape }}</a>
       </div>
     </div>
@@ -104,7 +104,7 @@
 
   <div class="pd-sticky" data-pd-sticky>
     <span class="pd-sticky__name">{{ product.title | escape }}</span>
-    <button type="button" class="am-btn am-btn--gold" data-order-now data-product-title="{{ product.title | escape }}" data-product-url="{{ product.url }}">Order now</button>
+    <button type="button" class="am-btn am-btn--gold" data-pd-to-form>Add to cart</button>
   </div>
 </div>
 
@@ -279,6 +279,12 @@
 
 <script>
   (function () {
+    document.querySelectorAll('#AmPD-{{ section.id }} [data-pd-to-form]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = document.querySelector('form[data-product-form]');
+        if (f) f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
     var bar = document.querySelector('#AmPD-{{ section.id }} [data-pd-sticky]');
     if (!bar) return;
     function onScroll() { bar.classList.toggle('is-on', window.scrollY > 520); }
@@ -296,7 +302,7 @@
     { "type": "text", "id": "quality_heading", "label": "Quality panel heading", "default": "Our quality promise" },
     { "type": "textarea", "id": "quality_points", "label": "Quality panel points (one per line)", "default": "Pure, high-quality spices\nQuality checked at every stage, from raw material to packing\nProcessed in our own facilities in Vadodara with in-house cold storage" },
     { "type": "textarea", "id": "storage_text", "label": "Storage text", "default": "Store in a cool, dry place, away from direct sunlight. Keep the pack tightly closed after opening." },
-    { "type": "textarea", "id": "cta_text", "label": "Call-to-action text", "default": "Tell us the pack size and quantity you need, for home use or bulk orders, and we will get back to you." },
+    { "type": "textarea", "id": "cta_text", "label": "Call-to-action text", "default": "Choose your pack size and add it to your cart. For bulk orders, call us." },
     { "type": "text", "id": "phone", "label": "Phone number", "default": "+91-757 303 0683" }
   ],
   "blocks": [

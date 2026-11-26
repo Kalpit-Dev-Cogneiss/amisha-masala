@@ -46,7 +46,7 @@
     "social_pinterest_link": "",
     "social_vimeo_link": "",
     "enable_ajax": true,
-    "enable_drawer_cart": false,
+    "enable_drawer_cart": true,
     "title_collection_suggest": "You may also like these products",
     "collection_suggest": "spices",
     "text_style": "uppercase",
