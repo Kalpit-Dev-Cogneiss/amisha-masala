@@ -320,3 +320,23 @@ html.am-js [data-reveal].is-in { opacity: 1; transform: none; }
 [data-section-type="cart-template"] .text-link.hover-underline { padding: 9px 20px; font-size: 15px; border-bottom-width: 2px; }
 [data-section-type="cart-template"] .text-link.hover-underline::after,
 [data-section-type="cart-template"] .text-link.hover-underline::before { display: none !important; }
+
+/* cart: clean quantity pill and breathing room under Continue shopping */
+[data-section-type="cart-template"] .quantity-selector { display: inline-flex; align-items: center; padding: 2px; }
+[data-section-type="cart-template"] .quantity-selector input,
+[data-section-type="cart-template"] .quantity-selector button,
+[data-section-type="cart-template"] .quantity-selector .quantity__button[name=minus],
+[data-section-type="cart-template"] .quantity-selector .quantity__button[name=plus] {
+  width: 36px;
+  height: 36px;
+  border: 0 !important;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--am-ink);
+}
+[data-section-type="cart-template"] .quantity-selector input { width: 34px; font-size: 15px; font-weight: 600; text-align: center; }
+[data-section-type="cart-template"] .quantity-selector button:hover:not(.disabled) { background: var(--am-cream); color: var(--am-red); }
+[data-section-type="cart-template"] .quantity-selector button.disabled { opacity: 0.4; }
+[data-section-type="cart-template"] form.cart .col-xl-4 .text-center.mt-3 { padding-bottom: 22px; }
