@@ -53,7 +53,7 @@
                                                     <img
                                                             class="cart__image{% if item.image == null %} hide{% endif %}"
 
-                                                            src="{{ item | image_url: height: 190 }}"
+                                                            src="{{ item | image_url: width: 400 }}"
                                                             loading="lazy"
                                                             alt="{{ item.image.alt | escape }}"
                                                             width="{{ item.image.width }}"
