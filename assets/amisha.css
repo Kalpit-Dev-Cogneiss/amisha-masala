@@ -340,3 +340,9 @@ html.am-js [data-reveal].is-in { opacity: 1; transform: none; }
 [data-section-type="cart-template"] .quantity-selector button:hover:not(.disabled) { background: var(--am-cream); color: var(--am-red); }
 [data-section-type="cart-template"] .quantity-selector button.disabled { opacity: 0.4; }
 [data-section-type="cart-template"] form.cart .col-xl-4 .text-center.mt-3 { padding-bottom: 22px; }
+
+/* cart items: equal top and bottom padding */
+[data-section-type="cart-template"] [data-cart-line-items] { padding: 0 28px; }
+[data-section-type="cart-template"] [data-cart-item] > .border-bottom { padding: 20px 0 !important; margin: 0 !important; }
+[data-section-type="cart-template"] [data-cart-item]:last-child > .border-bottom { border-bottom: 0 !important; }
+@media (max-width: 575px) { [data-section-type="cart-template"] [data-cart-line-items] { padding: 0 14px; } }
