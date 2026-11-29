@@ -564,7 +564,7 @@ theme.Images = (function () {
         }
 
         var match = src.match(
-            /\.(jpg|jpeg|gif|png|bmp|bitmap|tiff|tif)(\?v=\d+)?$/i
+            /\.(jpg|jpeg|gif|png|bmp|bitmap|tiff|tif|webp|avif)(\?v=\d+)?$/i
         );
 
         if (match !== null) {
