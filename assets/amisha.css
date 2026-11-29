@@ -247,7 +247,7 @@ html.am-js [data-reveal].is-in { opacity: 1; transform: none; }
 /* order summary card */
 [data-section-type="cart-template"] form.cart .col-12.col-xl-4 > div,
 [data-section-type="cart-template"] form.cart .col-xl-4 > div {
-  padding: clamp(24px, 2.6vw, 38px);
+  padding: 0;
   border-radius: 28px;
   background: #fff;
   box-shadow: 0 28px 60px rgba(74, 8, 8, 0.16);
@@ -297,3 +297,26 @@ html.am-js [data-reveal].is-in { opacity: 1; transform: none; }
 }
 [data-section-type="cart-template"] .text-link.hover-underline:hover { background: var(--am-wine); color: #fff; }
 @media (max-width: 575px) { [data-section-type="cart-template"] [data-cart-line-items] { padding: 4px 14px; } }
+
+/* order summary: tighter spacing */
+[data-section-type="cart-template"] form.cart .col-xl-4 .p-2 { padding: 22px 22px 24px !important; }
+[data-section-type="cart-template"] form.cart .col-xl-4 h3 {
+  margin: 0 0 16px !important;
+  font-size: clamp(24px, 2.2vw, 30px);
+  line-height: 1.1;
+}
+[data-section-type="cart-template"] .cart-note label { display: block; margin: 0 0 6px; font-size: 14px; font-weight: 600; }
+[data-section-type="cart-template"] .cart-note__input { min-height: 0; height: 76px; padding: 10px 14px; border-radius: 14px; resize: vertical; }
+.am-coupon { margin-top: 14px; padding: 14px; border-radius: 16px; }
+.am-coupon__label { margin-bottom: 8px; font-size: 14px; }
+.am-coupon__input { padding: 10px 14px; border-radius: 12px; }
+.am-coupon__hint { margin-top: 6px; font-size: 12px; line-height: 1.4; }
+[data-section-type="cart-template"] form.cart .col-xl-4 .mt-4 { margin-top: 12px !important; }
+[data-section-type="cart-template"] .cart-subtotal { margin-top: 10px; padding: 12px 0 2px; }
+[data-section-type="cart-template"] .cart-subtotal__price { font-size: 22px; }
+[data-section-type="cart-template"] .cart__shipping { margin: 2px 0 12px; font-size: 13px; }
+[data-section-type="cart-template"] .cart__submit { padding: 14px 22px; }
+[data-section-type="cart-template"] form.cart .col-xl-4 .text-center.mt-3 { margin-top: 10px !important; }
+[data-section-type="cart-template"] .text-link.hover-underline { padding: 9px 20px; font-size: 15px; border-bottom-width: 2px; }
+[data-section-type="cart-template"] .text-link.hover-underline::after,
+[data-section-type="cart-template"] .text-link.hover-underline::before { display: none !important; }
