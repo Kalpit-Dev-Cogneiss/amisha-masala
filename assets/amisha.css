@@ -225,7 +225,7 @@ html.am-js [data-reveal].is-in { opacity: 1; transform: none; }
 [data-section-type="cart-template"] [data-cart-item] .border-bottom { border-color: rgba(74, 8, 8, 0.12) !important; }
 [data-section-type="cart-template"] [data-cart-item]:last-child .border-bottom { border-bottom: 0 !important; margin-bottom: 0 !important; }
 [data-section-type="cart-template"] .cart__image-wrapper { border-radius: 18px; overflow: hidden; background: var(--am-cream); }
-[data-section-type="cart-template"] .cart__image { width: 100%; height: auto; display: block; }
+[data-section-type="cart-template"] .cart__image { width: auto; max-width: 100%; height: auto; max-height: 150px; object-fit: contain; display: block; margin: 0 auto; }
 [data-section-type="cart-template"] .cart__product-title {
   font-family: var(--bs-font-heading-family);
   font-size: clamp(18px, 1.7vw, 24px);
