@@ -133,10 +133,13 @@ html.am-js [data-reveal].is-in { opacity: 1; transform: none; }
   padding: 18px 30px;
   font-size: 15px;
   letter-spacing: 0.12em;
-  box-shadow: 0 16px 34px rgba(236, 29, 29, 0.38);
+  box-shadow: 0 8px 18px rgba(236, 29, 29, 0.28);
   transition: transform 0.35s var(--am-ease), box-shadow 0.35s;
 }
-.product-single .order-now-btn:hover { transform: translateY(-3px); box-shadow: 0 22px 44px rgba(236, 29, 29, 0.5); }
+.product-single .order-now-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(236, 29, 29, 0.36); }
+/* keep the button glow from being clipped into a tinted box */
+.product-single .product-form__controls-group--submit,
+.product-single .product-form__item--submit { overflow: visible !important; background: transparent !important; }
 .am-pd-call { background: transparent !important; color: var(--am-wine) !important; border: 2px solid var(--am-wine); box-shadow: none !important; }
 .am-pd-call:hover { background: var(--am-wine) !important; color: #fff !important; }
 .am-pd-chips { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 6px; padding: 0; list-style: none; }
