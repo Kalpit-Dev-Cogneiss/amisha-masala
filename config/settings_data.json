@@ -219,6 +219,7 @@
         "disabled": false,
         "settings": {}
       }
-    }
+    },
+    "cart_goal_enable": false
   }
 }

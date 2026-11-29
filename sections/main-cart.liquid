@@ -25,6 +25,7 @@
             data-cart-wrapper
     >
         <div class="cart-header mb-4 mb-lg-5 pt-5">
+            <span class="am-eyebrow">Amisha Masala</span>
             <h1 class="cart-header__title h3">{{ 'cart.general.title' | t }}</h1>
         </div>
         <form action="{{ routes.cart_url }}" method="post" novalidate class="cart">
@@ -429,6 +430,11 @@
                                     >{{ cart.note }}</textarea>
                                 </div>
                             {% endif %}
+                            <div class="am-coupon">
+                                <label class="am-coupon__label" for="CartDiscountCode"><i class="bi bi-tag"></i> Discount code</label>
+                                <input type="text" id="CartDiscountCode" name="discount" class="am-coupon__input" placeholder="Enter your coupon code" autocomplete="off" autocapitalize="characters" spellcheck="false">
+                                <span class="am-coupon__hint">Applied when you check out. Automatic discounts show below.</span>
+                            </div>
                             <div class="mt-4">
                                 {% assign cart_discounts = 'template ' | split: ' ' %}
                                 {% if cart.cart_level_discount_applications.size > 0 %}
@@ -507,7 +513,7 @@
                             </div>
                         </div>
                         <div class="text-center mt-3">
-                            <a href="{{ routes.all_products_collection_url }}" class="text-link hover-underline">
+                            <a href="{{ routes.collections_url }}/spices" class="text-link hover-underline">
                                 {{ 'cart.general.continue_shopping' | t }}
                                 <i class="bi bi-arrow-right ms-2"></i>
                             </a>
@@ -534,7 +540,7 @@
                     <p>{{ 'cart.general.cookies_required' | t }}</p>
                 </div>
             </div>
-            <a href="{{ routes.all_products_collection_url }}" class="btn btn-outline btn-has-icon-after cart__continue-btn">
+            <a href="{{ routes.collections_url }}/spices" class="btn btn-outline btn-has-icon-after cart__continue-btn">
                 {{- 'general.404.link' | t -}}
                 <i class="bi bi-arrow-right fs-12 ms-2"></i>
             </a>
