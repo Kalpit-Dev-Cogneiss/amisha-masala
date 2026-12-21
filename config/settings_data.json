@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "current": {
     "favicon": "shopify://shop_images/amisha-logo.png",
@@ -7,7 +16,7 @@
     "currency_code_enabled": false,
     "type_base_font": "helvetica_n4",
     "type_base_size": 16,
-    "type_header_font": "grandstander_n9",
+    "type_header_font": "lato_n7",
     "type_header_base_size": 20,
     "type_font": "heading",
     "type_card_product_font": "heading",
