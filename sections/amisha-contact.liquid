@@ -1,5 +1,5 @@
 {% comment %}
-  Amisha Masala - contact page: dark hero, three quick-contact cards, map and a message form.
+  Amisha Masala - contact page: dark hero, phone and email cards and a message form.
   The form posts to Shopify's built-in contact form (email goes to the store's customer email).
 {% endcomment %}
 {%- liquid
@@ -30,11 +30,6 @@
         <span class="am-ccard__label">Email us</span>
         <span class="am-ccard__value">{{ section.settings.email | escape }}</span>
         <span class="am-ccard__sub">We reply as soon as we can</span>
-      </a>
-      <a class="am-ccard" target="_blank" rel="noopener" data-reveal style="--i: 2;">
-        <span class="am-ccard__icon"><i class="bi bi-geo-alt-fill"></i></span>
-        <span class="am-ccard__label">Visit us</span>
-        <span class="am-ccard__value">{{ section.settings.address | escape | newline_to_br }}</span>
       </a>
     </div>
 
@@ -93,7 +88,7 @@
   #AmContact-{{ section.id }} .am-contact__intro { max-width: 640px; margin: 0 auto; font-size: clamp(17px, 1.8vw, 22px); line-height: 1.65; color: rgba(255, 255, 255, 0.88); }
 
   #AmContact-{{ section.id }} .am-contact__cards-wrap { position: relative; margin-top: clamp(-150px, -11vw, -90px); z-index: 2; }
-  #AmContact-{{ section.id }} .am-contact__cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  #AmContact-{{ section.id }} .am-contact__cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 860px; margin: 0 auto; }
   #AmContact-{{ section.id }} .am-ccard {
     display: flex;
     flex-direction: column;
