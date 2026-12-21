@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.header.name",
   "type": "header",
@@ -9,7 +18,7 @@
           "type": "announcement",
           "settings": {
             "text": "",
-            "subtext": "<p>Manufacturers of spices &amp; masalas - Vadodara, Gujarat</p>",
+            "subtext": "<p>Free Shipping on Orders of <strong>2 Kg & Above</strong></p>",
             "button_link": "",
             "use_custom_colors": true,
             "color_text": "#ffffff",
@@ -27,8 +36,6 @@
     },
     "header": {
       "type": "header",
-      "blocks": {},
-      "block_order": [],
       "settings": {
         "main_linklist": "main-menu",
         "enable_search": true,
