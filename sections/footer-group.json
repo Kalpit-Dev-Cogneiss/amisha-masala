@@ -43,10 +43,10 @@
       ],
       "settings": {
         "heading": "AMISHA MASALA",
-        "subheading": "<p>984/2, GIDC, Makarpura, Vadodara - 390 010, Gujarat</p><p>+91-757 303 0683<br>mail@amishamasala.com</p>",
+        "subheading": "<p>984/2, GIDC, Makarpura, Vadodara - 390 010, Gujarat</p><p>+91-757 303 0683<br/>mail@amishamasala.com</p>",
         "show_socials_icons": true,
         "show_newsletter": true,
-        "show_policy": true,
+        "show_policy": false,
         "show_payment_icons": true,
         "color_footer_bg": "#ec1d1d",
         "color_footer_text": "#ffffff",
